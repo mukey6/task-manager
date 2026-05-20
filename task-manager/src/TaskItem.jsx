@@ -7,6 +7,7 @@ function TaskItem({ task, onToggle, onDelete }) {
   // "onToggle" is a function to mark the task done/undone
   // "onDelete" is a function to remove the task
 
+
   const priorityColors = {
     high: "bg-red-100 text-red-700",
     medium: "bg-yellow-100 text-yellow-700",
